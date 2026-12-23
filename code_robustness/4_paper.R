@@ -150,9 +150,7 @@ summary(lm(reg_formula("ics_support", c(variables_socio_demos, "!gcs_understood"
 wtd.mean(sapply(countries, function(c) wtd.mean(d(c)$ncs_support > 0, d(c)$weight)) - c(0.440548811, .377372885, 0.715080473, 0.541907808, 0.578242322, 0.579737655, NA, 0.592091901, NA, NA, 0.529638041), adult_pop, na.rm = T)
 
 
-sapply(c("all", countries), function(c) round(mean(d(c)$global_tax_support, na.rm = T), 3))
-sapply(c("all", countries), function(c) round(mean(d(c)$hic_tax_support, na.rm = T), 3))
-sapply(c("all", countries), function(c) round(mean(d(c)$intl_tax_support, na.rm = T), 3))
+round(heatmap_table(vars = variables_wealth_tax_support, data = all, along = "country_name", levels = levels_default, conditions = ">= 1", export_xls = F, folder = "../figures/"), 3)
 with(e, summary(lm(wealth_tax_support ~ (variant_wealth_tax == "global") + (variant_wealth_tax == "intl"))))
 
 
