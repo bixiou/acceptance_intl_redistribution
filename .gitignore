@@ -1,0 +1,8 @@
+.Rproj.user
+.Rhistory
+*.RData
+*qualtrics_credential.R
+*openai_key.txt
+*.Renviron
+papers/build/
+~$*

@@ -1,0 +1,84 @@
+\providecommand{\mainfile}{support_global_redistr_JPubE}
+\newcommand{\anon}[1]{#1}
+
+\documentclass[12pt,english]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{tgpagella}
+\usepackage{mathpazo}
+\usepackage[margin=1.5in]{geometry}
+\usepackage{fullpage}
+\usepackage{hwemoji}
+\usepackage[round,sort&compress]{natbib}
+\usepackage{xurl}
+\usepackage{xcolor}
+\usepackage{xr}
+\usepackage[hyperfootnotes=false]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=purple, linkcolor=blue, citecolor=violet}
+\IfFileExists{\mainfile.aux}{\externaldocument{\mainfile}}{\IfFileExists{build/\mainfile.aux}{\externaldocument{build/\mainfile}}{\externaldocument{\mainfile}}}
+\makeatletter
+\def\Hy@AppPrefixHref{%
+  \xdef\HyperGlobalCurrentHref{app-\HyperGlobalCurrentHref}%
+  \let\HyperLocalCurrentHref\HyperGlobalCurrentHref
+  \ifHy@localanchorname\let\@currentHref\HyperLocalCurrentHref\else\global\let\@currentHref\HyperGlobalCurrentHref\fi}
+\AtBeginDocument{%
+  \let\Hy@MakeCurrentHrefOrig\Hy@MakeCurrentHref
+  \def\Hy@MakeCurrentHref#1{\Hy@MakeCurrentHrefOrig{#1}\Hy@AppPrefixHref}%
+  \let\hyper@makecurrentOrig\hyper@makecurrent
+  \def\hyper@makecurrent#1{\hyper@makecurrentOrig{#1}\Hy@AppPrefixHref}}
+\makeatother
+\usepackage{bm}
+\usepackage{indentfirst}
+\usepackage[leqno]{amsmath}
+\usepackage{amssymb}
+\usepackage{eurosym}
+\usepackage{babel}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{gensymb}
+\usepackage{textcomp}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{makecell}
+\usepackage{paracol}
+\usepackage{morefloats}
+\usepackage[export]{adjustbox}
+\usepackage{pdflscape}
+\usepackage{longtable}
+\renewcommand{\floatpagefraction}{.99}
+\extrafloats{300}
+\usepackage{lineno}
+\modulolinenumbers[5]
+\linenumbers
+
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \bfseries Online Appendix}\\[6pt]
+  {\Large Public Acceptance of International Redistribution in High-Income Countries}
+\end{center}
+
+\tableofcontents
+\clearpage
+
+\appendix
+\onehalfspacing
+\input{app}
+\ifdefined\extraappendix\input{\extraappendix}\fi
+
+\clearpage
+\singlespacing
+\bibliographystyle{elsarticle-harv-doi}
+\bibliography{references_JPubE}
+
+\clearpage
+\listoftables
+\listoffigures
+
+\end{document}

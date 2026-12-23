@@ -1,0 +1,596 @@
+{
+	"FR": {
+		"Économie": [
+			"Indexer totalement les retraites sur l’inflation",
+			"Augmenter le SMIC à 1600€ net par mois",
+			"Restaurer l'âge légal de départ à la retraite à 62 ans",
+			"-" 
+		],
+		"Société": [
+			"Supprimer le droit du sol",
+			"Peines planchers pour les récidivistes et responsabilité pénale à 16 ans",
+			"Instaurer le Référendum d’Initiative Citoyenne (RIC)",
+			"-" 
+		],
+		"Climat": [
+			"Construire 14 nouveaux réacteurs nucléaires",
+			"Supprimer les Zones à Faibles Émissions (ZFE)",
+			"-" 
+		],
+		"Fiscalité": [
+			"Défiscaliser les primes jusqu’à 10 000 € par an",
+			"Exonérer d’impôt sur le revenu les jeunes de moins de 30 ans",
+			"Baisser l'impôt sur le revenu jusqu'à 4000€/mois net et l'augmenter au-delà",
+			"Rétablir un impôt sur la fortune (ISF) renforcé",
+			"-" 
+		],
+		"Politique étrangère": [
+			"Taxe mondiale sur les millionnaires, dont 30 % financerait la santé et l’éducation dans les pays à bas revenus",
+			"Réduire l’aide au développement",
+			"Doubler le budget militaire d'ici 2030",
+			"-" 
+		] 
+	},
+	"EN-FR": {
+		"Economic issues": [
+			"Fully index pensions to inflation",
+			"Raise the minimum wage to 1,600 euros net per month",
+			"Restore the legal retirement age to 62",
+			"-" 
+		],
+		"Social issues": [
+			"Abolish birthright citizenship",
+			"Impose mandatory sentences for repeat offenders, and lower the age of criminal responsibility to 16",
+			"Establish the Citizens' Initiative Referendum (RIC)",
+			"-" 
+		],
+		"Climate policy": [
+			"Build 14 new nuclear reactors",
+			"Abolish Low Emission Zones (ZFE) that restrict car access in cities",
+			"-" 
+		],
+		"Tax system": [
+			"Tax-free bonuses of up to €10,000 per year",
+			"Exempt individuals under 30 from income tax ",
+			"Reduce income tax up to €4,000/month net and increase it above that.",
+			"Reinstate a reinforced wealth tax",
+			"-" 
+		],
+		"Foreign policy": [
+			"International tax on millionaires with 30% financing healthcare and education in low-income countries",
+			"Cut development aid",
+			"Double military budget by 2030",
+			"-" 
+		] 
+	},
+	"DE": {
+		"Wirtschaftspolitik": [
+			"Strompreise durch Steuersenkungen um 12 % senken",
+			"Mindestlohn bis 2026 auf 15 € erhöhen",
+			"500 Milliarden Euro in strategische Sektoren wie Stahl, Automobilindustrie und Verteidigung investieren",
+			"-" 
+		],
+		"Gesellschaft": [
+			"Einsatz elektronischer Fußfesseln zur Verfolgung von Gewalttätern gegen Frauen",
+			"20.000 € staatlicher Zuschuss bei Geburt eines Kindes",
+			"Beschleunigte Verfahren zur Erlangung der deutschen Staatsangehörigkeit einschränken",
+			"-" 
+		],
+		"Klimaschutz": [
+			"Aufhebung des Heizungsgesetzes, das erneuerbare Energien vorschreibt",
+			"Neuwagen mit Verbrennungsmotor ab 2035 verbieten.",
+			"-" 
+		],
+		"Steuerpolitik": [
+			"Keine Steuern auf Überstunden und Arbeit im Rentenalter",
+			"Abschaffung der Erbschaftssteuer",
+			"Komplette Wiedereinführung der Schuldenbremse",
+			"Höhere Steuern für die reichsten 1% zur Finanzierung von höherem Kindergeld, Bürgergeld und Mindestrente",
+			"-" 
+		],
+		"Außenpolitik": [
+			"Internationale Millionärssteuer mit 30 % zur Finanzierung von Gesundheit und Bildung in Ländern mit niedrigem Einkommen",
+			"Kürzung der Entwicklungshilfe",
+			"Die Ukraine militärisch und finanziell unterstützen",
+			"-" 
+		] 
+	},
+	"EN-DE": {
+		"Economic issues": [
+			"Lower electricity prices by 12% through tax reductions",
+			"Raise the minimum wage to €15 by 2026",
+			"Invest €500 billion in strategic industries like steel, automotive, and defense",
+			"-" 
+		],
+		"Social issues": [
+			"Use electronic ankle monitors to track violent offenders against women",
+			"Offer a birth grant of €20,000 for newborns",
+			"Restrict the fast-track path to German citizenship",
+			"-" 
+		],
+		"Climate policy": [
+			"Repeal the heating law that requires renewable energy",
+			"Ban new combustion-engine cars from 2035",
+			"-" 
+		],
+		"Tax system": [
+			"Exempt from taxes overtime work and work of retired people",
+			"Abolish the inheritance tax",
+			"Fully reinstate the debt brake",
+			"Higher taxes for the richest 1% to finance higher child benefit, citizen's income and minimum pension",
+			"-" 
+		],
+		"Foreign policy": [
+			"International tax on millionaires with 30% financing healthcare and education in low-income countries",
+			"Cut development aid",
+			"Support Ukraine militarily and financially",
+			"-" 
+		] 
+	},
+	"IT": {
+		"Politica economica": [
+			"Incrementare l'assegno di nascita fino a 3.600 euro per i neonati",
+			"Destinare i fondi UE non utilizzati all'esenzione fiscale per le aziende che assumono",
+			"Introdurre un salario minimo a norma di legge di 10€ all'ora",
+			"Riduzione dell'orario di lavoro senza ridurre gli stipendi",
+			"-" 
+		],
+		"Politica sociale": [
+			"Imporre un limite legale della migrazione in Italia e trattare le richieste di asilo al di fuori dell'UE",
+			"Riconoscere il matrimonio tra persone dello stesso sesso",
+			"Introdurre l'istruzione in età della prima infanzia gratuita e obbligatoria (fino ai 3 anni)",
+			"-" 
+		],
+		"Politica climatica": [
+			"Annullare il divieto di nuove auto con motore a combustione a partire dal 2035",
+			"Raddoppiare la capacità di energia rinnovabile entro il 2030",
+			"-" 
+		],
+		"Politica fiscale": [
+			"Riduzione dell'imposta sul reddito per i nuclei familiari a basso reddito",
+			"Sostituire l'imposta sul reddito con una flat tax del 15%.",
+			"-" 
+		],
+		"Politica estera": [
+			"Tassa internazionale sui milionari, il cui 30% finanzierebbe l'assistenza sanitaria e l'istruzione nei Paesi a basso reddito",
+			"Tagliare gli aiuti allo sviluppo",
+			"Sviluppare una difesa militare comune europea",
+			"-" 
+		] 
+	},
+	"EN-IT": {
+		"Economic issues": [
+			"Increase the birth grant to up to €3,600 for newborns",
+			"Use unspent EU funds to exempt hiring companies from taxes",
+			"Introduce a legal minimum wage at 10€ per hour",
+			"Reduce working hours without reducing salaries",
+			"-" 
+		],
+		"Social issues": [
+			"Legal limit on migration and process asylum requests outside the EU",
+			"Recognize same-sex marriage",
+			"Introduce free and mandatory early education (until 3 years old)",
+			"-" 
+		],
+		"Climate policy": [
+			"Cancel the ban on new combustion-engine cars from 2035",
+			"Double the capacity of renewable energy by 2030",
+			"-" 
+		],
+		"Tax system": [
+			"Reduce the income tax on low-income households",
+			"Replace the income tax by a 15% flat tax",
+			"-" 
+		],
+		"Foreign policy": [
+			"International tax on millionaires with 30% financing healthcare and education in low-income countries",
+			"Cut development aid",
+			"Develop a common EU defense",
+			"-" 
+		] 
+	},
+	"PL": {
+		"Kwestie ekonomiczne": [
+			"Rozwój produkcji kolejowej i inwestycje w infrastrukturę",
+			"Przeznaczenie 5% PKB na wydatki wojskowe do 2030 r",
+			"-" 
+		],
+		"Kwestie społeczne": [
+			"Przywrócenie praw reprodukcyjnych, w tym prawa do aborcji",
+			"Złagodzenie restrykcji w zakresie zgromadzeń publicznych i protestów",
+			"Wydłużony urlop rodzicielski, ulgi podatkowe na dzieci i możliwość pracy zdalnej",
+			"-" 
+		],
+		"Polityka klimatyczna": [
+			"Rezygnacja z węgla do 2035 r.",
+			"Zakaz sprzedaży nowych samochodów z silnikiem spalinowym do 2035 r.",
+			"-" 
+		],
+		"System podatkowy": [
+			"Obniżenie podatków dla gospodarstw domowych o niskich dochodach poprzez zwiększenie kwoty wolnej od podatku",
+			"Zwiększenie podatków od zysków dużych korporacji cyfrowych oraz firm zajmujących się paliwami kopalnymi",
+			"Zwolnienie z podatku dochodowego dla seniorów opóźniających przejście na emeryturę",
+			"-" 
+		],
+		"Polityka zagraniczna": [
+			"Międzynarodowy podatek od milionerów, z 30% finansowaniem opieki zdrowotnej i edukacji w krajach o niskich dochodach",
+			"Ograniczenie pomocy rozwojowej",
+			"Zatrzymanie osób, którym odmówiono azylu, do czasu ich deportacji",
+			"-" 
+		] 
+	},
+	"EN-PL": {
+		"Economic issues": [
+			"Expansion of rail production and infrastructure investment",
+			"Allocate 5% of GDP to military expenditures by 2030",
+			"-" 
+		],
+		"Social issues": [
+			"Restoring abortion rights",
+			"Relax restrictions on public assembly and protest",
+			"Extended parental leave, tax benefits for children, and remote work option",
+			"-" 
+		],
+		"Climate policy": [
+			"Phase out coal by 2035",
+			"Ban the sale of new combustion-engine cars by 2035",
+			"-" 
+		],
+		"Tax system": [
+			"Reduce taxes on low-income households by increasing the tax-free income allowance",
+			"Taxes on the profits of large digital corporations and fossil fuel companies",
+			"Income tax exemption for seniors delaying retirement",
+			"-" 
+		],
+		"Foreign policy": [
+			"International tax on millionaires with 30% financing healthcare and education in low-income countries",
+			"Cut development aid",
+			"Detention of rejected asylum seekers until they can be deported",
+			"-" 
+		] 
+	},
+	"ES-ES": {
+		"Asuntos económicos": [
+			"Fijar el salario mínimo en 1350€/mes",
+			"Reducir la semana laboral a 36 horas antes de 2030 sin merma salaria",
+			"Fomentar la flexibilidad horaria mediante un banco de horas",
+			"-" 
+		],
+		"Asuntos sociales": [
+			"Reforzar la regulación de las redes sociales en materia de transparencia, control de la desinformación e identidad verificada",
+			"Educación de 0 a 3 años gratuita",
+			"Crear centros fuera de la UE para tramitar las solicitudes de asilo",
+			"-" 
+		],
+		"Políticas climáticas": [
+			"Ampliar los bonos sociales térmico y eléctrico",
+			"Un plan nacional de inversiones para mejorar la gestión del agua",
+			"-" 
+		],
+		"Sistema fiscal": [
+			"Bajar el impuesto sobre la renta a la clase media y aumentarlo a los hogares ricos",
+			"Suprimir el impuesto sobre el patrimonio y bajar los tipos del impuesto de sociedades",
+			"Reducir los impuestos en zonas rurales mediante la Ley de Fiscalidad Agraria",
+			"-" 
+		],
+		"Política exterior": [
+			"Impuesto internacional a los millonarios con un 30% para financiar la sanidad y la educación en países de renta baja",
+			"Reducir la ayuda al desarrollo a los países de renta baja",
+			"Aumentar el apoyo a Ucrania y mantener las sanciones a Rusia",
+			"-" 
+		] 
+	},
+	"EN-ES": {
+		"Economic issues": [
+			"Set the minimum wage at 1350€/month",
+			"Reduce the workweek to 36 hours by 2030 without salary cut",
+			"Promote flexible working hours through a time bank",
+			"-" 
+		],
+		"Social issues": [
+			"Strengthen social media regulation for transparency, misinformation control, and verified identity",
+			"Free early education (from 0 to 3 years)",
+			"Create centers outside the EU to process asylum requests",
+			"-" 
+		],
+		"Climate policy": [
+			"Extend the social electricity voucher",
+			"A national investment plan to enhance water management",
+			"-" 
+		],
+		"Tax system": [
+			"Lower the income tax on the middle class and increase it on rich households",
+			"Abolish the wealth tax and lower corporate tax rates",
+			"Reduce taxation in rural areas through the Agricultural Taxation Act",
+			"-" 
+		],
+		"Foreign policies": [
+			"International tax on millionaires with 30% financing healthcare and education in low-income countries",
+			"Cut development aid",
+			"Increase support for Ukraine and maintain sanctions on Russia",
+			"-" 
+		] 
+	},
+	"EN-GB": {
+		"Economic issues": [
+			"30 hours of free childcare per week for working parents",
+			"Healthcare plan: more appointments by utilising overtime employment, recruitment in mental care and dentistry coverage",
+			"Raising the minimum wage to £15 per hour",
+			"A 4-day working week",
+			"-" 
+		],
+		"Social issues": [
+			"Legal limit on migration and deportation to Rwanda",
+			"Enforce neighbourhood policing through recruitment and new equipment",
+			"Increase the Universal Credit for low-income households",
+			"-" 
+		],
+		"Climate policy": [
+			"Investment in renewables and nuclear to achieve zero-emissions electricity in 2030",
+			"A ban on domestic flights for trips under three hours by train",
+			"-" 
+		],
+		"Tax system": [
+			"Fight tax avoidance by abolishing the non-domiciled tax status",
+			"Abolish the inheritance tax for estates under £2 million",
+			"Abolish business rates",
+			"-" 
+		],
+		"Foreign policy": [
+			"International tax on millionaires with 30% financing healthcare and education in low-income countries",
+			"Cut development aid",
+			"Deepen Brexit by removing or reforming EU-inherited laws",
+			"-" 
+		] 
+	},
+	"JA": {
+		"経済問題": [
+			"最低賃金を時給1,500円に引き上げる",
+			"18歳までの子ども全員に月額15,000円の子ども手当を支給する",
+			"-" 
+		],
+		"社会問題": [
+			"選挙区合併の廃止",
+			"同性婚を認める",
+			"パートタイム労働者への年金受給資格の拡大",
+			"リスキル、公正な賃金、キャリアの継続性を通じて女性のエンパワーメントを促進する",
+			"-" 
+		],
+		"気候政策": [
+			"2030年までに再生可能エネルギーによる電力50％を達成",
+			"エコロジカル・トランジションに150兆円を投資",
+			"-" 
+		],
+		"税制": [
+			"最富裕層への（所得税と相続税の）増税と最貧困層への減税",
+			"中低所得世帯への消費税還付制度の導入",
+			"財政均衡を回復し、2025年までに財政黒字を達成する。",
+			"-" 
+		],
+		"外交政策": [
+			"富裕層への国際課税を実施し、その30%を低所得国の医療・教育に充てる",
+			"政府開発援助を削減する",
+			"北朝鮮の核・ミサイル計画の完全な廃棄を要求する。",
+			"-" 
+		] 
+	},
+	"EN-JA": {
+		"Economic issues": [
+			"Raise the minimum wage to ¥1,500 per hour",
+			"Provide child allowance of ¥15,000 per month for all children up to age 18",
+			"-" 
+		],
+		"Social issues": [
+			"Eliminate electoral district mergers (gōku kaiketsu)",
+			"Recognize same-sex marraige",
+			"Expand eligibility for pension coverage to part-time workers",
+			"Promote women’s empowerment through reskilling, fair pay, and career continuity",
+			"-" 
+		],
+		"Climate policy": [
+			"Achieve 50% of electricity from renewable sources by 2030",
+			"Invest 150,000 billion yen in the ecological transition",
+			"-" 
+		],
+		"Tax system": [
+			"Increase taxes (on income and inheritance) on the richest and reduce them on the poorest",
+			"Introduce a consumption tax refund system for low- and middle-income households",
+			"Restore fiscal balance and achieve a budget surplus by 2025",
+			"-" 
+		],
+		"Foreign policy": [
+			"International tax on millionaires with 30% financing healthcare and education in low-income countries",
+			"Cut development aid",
+			"Demand the complete dismantlement of North Korea’s nuclear and missile programs",
+			"-" 
+		] 
+	},
+	"EN": {
+		"Economic issues": [
+			"Cut federal spending by $1 trillion",
+			"Raise the federal minimum wage to $15/hour",
+			"Increase the Child and Dependent Care Tax Credit",
+			"-" 
+		],
+		"Social issues": [
+			"Enhance border security and limit immigration",
+			"Ensure nationwide access to abortion as a constitutional right",
+			"Deploy U.S. troops against drug cartels in Mexico",
+			"No immunity for crimes committed by a former president",
+			"-" 
+		],
+		"Climate policy": [
+			"Rejoin the Paris Agreement",
+			"Expedite the process for oil and gas drilling permits on federal land",
+			"-" 
+		],
+		"Tax system": [
+			"Repeal all Trump import tariff increases",
+			"Raise the capital gains tax rate to 28% for individuals earning over $1 million",
+			"Extend the Trump tax cuts",
+			"-" 
+		],
+		"Foreign policy": [
+			"International tax on millionaires with 30% financing healthcare and education in low-income countries",
+			"Cut development aid",
+			"Negotiate an immediate ceasefire in Ukraine, recognize new Russian territories and withdraw support to Ukraine",
+			"-" 
+		] 
+	},
+	"ES-US": {
+		"Asuntos económicos": [
+			"Recortar el gasto federal en 1 billón de dólares",
+			"Aumentar el salario mínimo federal a 15 dólares la hora.",
+			"Aumentar el crédito fiscal por cuidado de hijos y dependientes",
+			"-" 
+		],
+		"Asuntos sociales": [
+			"Aumentar la seguridad fronteriza y limitar la inmigración",
+			"Garantizar en todo el país el acceso al aborto como derecho constitucional",
+			"Despliegue de tropas estadounidenses contra los cárteles de la droga en México",
+			"No inmunidad para los delitos cometidos por un ex presidente",
+			"-" 
+		],
+		"Política climática": [
+			"Reincorporación al Acuerdo de París",
+			"Agilizar el proceso para los permisos de perforación de petróleo y gas en terrenos federales",
+			"-" 
+		],
+		"Sistema fiscal": [
+			"Derogar todas las subidas de aranceles a la importación de Trump",
+			"Elevar el tipo impositivo de las plusvalías al 28% para las personas físicas que ganen más de un millón de dólares",
+			"Prolongar los recortes de impuestos de Trump",
+			"-" 
+		],
+		"Política exterior": [
+			"Impuesto internacional a los millonarios con un 30% que financie la sanidad y la educación en países de renta baja",
+			"Recortar la ayuda al desarrollo",
+			"Negociar un alto el fuego inmediato en Ucrania, reconocer nuevos territorios rusos y retirar el apoyo a Ucrania",
+			"-" 
+		] 
+	},
+	"FR-CH": {
+		"Économie": [
+			"Stopper la croissance du secteur public et réduire les coûts administratifs",
+			"Déréglementer et flexibiliser le marché du travail",
+			"Plafonner les primes d'assurance maladie à 10 % du revenu du ménage",
+			"-" 
+		],
+		"Société": [
+			"Augmenter les rentes en introduisant un 13e mois de versement de l'AVS",
+			"Introduire un impôt sur les immigrants",
+			"Réduire le coût des services de garde d'enfants pour les parents grâce à une aide nationale",
+			"-" 
+		],
+		"Climat": [
+			"Éliminer progressivement les voitures à moteur à combustion d'ici à 2040",
+			"Remplacer les systèmes de chauffage à base de combustibles fossiles par des énergies renouvelables",
+			"-" 
+		],
+		"Fiscalité": [
+			"Supprimer l'imposition de la valeur locative pour favoriser l'accès à la propriété",
+			"Augmenter les droits de succession sur les grandes fortunes",
+			"Introduire une imposition indépendante de l’état civil pour mettre fin aux pénalités de mariage",
+			"-" 
+		],
+		"Politique étrangère": [
+			"Taxe mondiale sur les millionnaires, dont 30 % pour financer la santé et l’éducation dans les pays à faible revenu",
+			"Réduire l’aide au développement",
+			"Rejoindre l'UE",
+			"-" 
+		] 
+	},
+	"DE-CH": {
+		"Wirtschaftspolitik": [
+			"Das Wachstum des öffentlichen Sektors stoppen und die Verwaltungskosten senken",
+			"Deregulierung und Flexibilisierung des Arbeitsmarktes",
+			"Begrenzung der Krankenkassenprämien auf 10 % des Haushaltseinkommens",
+			"-" 
+		],
+		"Gesellschaft": [
+			"Rentenerhöhung durch Einführung eines 13. AHV-Monats.",
+			"Einführung einer Steuer auf Einwanderer",
+			"Senkung der Kinderbetreuungskosten für Eltern durch nationale Unterstützung",
+			"-" 
+		],
+		"Klimaschutz": [
+			"Schrittweise Abschaffung von Autos mit Verbrennungsmotor bis 2040",
+			"Fossile Heizsysteme durch erneuerbare Energien ersetzen",
+			"-" 
+		],
+		"Steuerpolitik": [
+			"Abschaffung der Eigenmietwert-Besteuerung um den Erwerb von Wohneigentum zu unterstützen.",
+			"Erhöhung der Erbschaftssteuer auf grosse Vermögen",
+			"Individualbesteuerung einführen, um die Heiratsstrafe abzuschaffen.",
+			"-" 
+		],
+		"Aussenpolitik": [
+			"Internationale Millionärssteuer mit 30 % zur Finanzierung von Gesundheit und Bildung in Ländern mit niedrigem Einkommen",
+			"Kürzung der Entwicklungshilfe",
+			"Der EU beitreten",
+			"-" 
+		] 
+	},
+	"EN-CH": {
+		"Economic issues": [
+			"Stop public sector growth and cut administrative costs",
+			"Deregulate and flexibilize the labor market",
+			"Cap health insurance premiums at 10% of household income",
+			"-" 
+		],
+		"Social issues": [
+			"Increase pensions by introducing a 13th month of AVS payment",
+			"Introduce a tax on immigrants",
+			"Reduce cost of childcare for parents through national support",
+			"-" 
+		],
+		"Climate policy": [
+			"Phase out combustion engine cars by 2040",
+			"Substitute fossil fuel heating systems with renewables",
+			"-" 
+		],
+		"Tax system": [
+			"Abolish rental value taxation to support property ownership",
+			"Increase inheritance taxes on large fortunes",
+			"Introduce individualized taxation to end marriage penalties",
+			"-" 
+		],
+		"Foreign policy": [
+			"International tax on millionaires with 30% financing healthcare and education in low-income countries",
+			"Cut development aid",
+			"Join the EU",
+			"-" 
+		] 
+	},
+	"IT-CH": {
+		"Politica economica": [
+			"Fermare la crescita del settore pubblico e tagliare i costi amministrativi",
+			"Deregolamentare e rendere più flessibile il mercato del lavoro",
+			"Mettere un tetto ai premi di assicurazione sanitaria al 10% del reddito familiare",
+			"-" 
+		],
+		"Politica sociale": [
+			"Aumentare le pensioni con l'introduzione di una tredicesima mensilità dell'AVS",
+			"Introdurre una tassa sugli immigrati",
+			"Ridurre il costo per i genitori dell'assistenza all'infanzia attraverso un sostegno a livello nazionale",
+			"-" 
+		],
+		"Politica climatica": [
+			"Eliminazione graduale delle auto con motore a combustione entro il 2040",
+			"Sostituire i sistemi di riscaldamento alimentati tramite combustibili fossili con le energie rinnovabili",
+			"-" 
+		],
+		"Politica fiscale": [
+			"Abolire la tassazione del valore locativo per sostenere la proprietà immobiliare",
+			"Aumentare le tasse di successione sui grandi patrimoni",
+			"Introdurre una tassazione personalizzata per porre fine alle sanzioni matrimoniali",
+			"-" 
+		],
+		"Politica estera": [
+			"Tassa internazionale sui milionari, il cui 30% finanzierebbe l'assistenza sanitaria e l'istruzione nei Paesi a basso reddito",
+			"Tagliare gli aiuti allo sviluppo",
+			"Aderire all'Unione Europea",
+			"-" 
+		] 
+	}
+}
