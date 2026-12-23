@@ -293,8 +293,8 @@ sapply(c("all", countries), function(c) round(wtd.mean(d(c)$custom_redistr_self_
 sapply(c("all", countries), function(c) round(wtd.mean(d(c)$custom_redistr_self_gain, d(c)$weight * d(c)$custom_redistr_satisfied), 3))
 decrit(all$custom_redistr_winners * all$custom_redistr_degree * all$custom_redistr_losers == 0, weights = all$weight, which = all$custom_redistr_satisfied > 0)
 
-100*sum(mean_custom_redistr[["all_satisfied"]][1:max_winners] - current[1:max_winners])/sum(current[1:1000])
 (max_winners <- min(which(mean_custom_redistr[["all_satisfied"]] < current_inc)))/10
+100*sum(mean_custom_redistr[["all_satisfied"]][1:max_winners] - current[1:max_winners])/sum(current[1:1000])
 (1000 - max(which(mean_custom_redistr[["all_satisfied"]] > current_inc)))/10
 round(mean_custom_redistr$all_satisfied[1]/12)
 Gini(current)

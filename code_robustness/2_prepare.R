@@ -54,6 +54,7 @@ policies_leaning_party <- policies_leaning_party_strict <- read.xlsx("../questio
 policies_leaning_strict[c("foreign_policy1", "foreign_policy2"),] <- c(0, 2)
 policies_leaning_party[c("foreign_policy1", "foreign_policy2"),] <- c(1, 1)
 thousandile_world_disposable_inc <- as.numeric(read.csv2("../data_ext/world_disposable_inc.csv", header = FALSE)[2:1001, 2])
+current_inc <- c(0, round(thousandile_world_disposable_inc))
 current <- c(0, thousandile_world_disposable_inc)
 temp <- read.xlsx("../data_ext/gdp.xlsx", sheet = "Data", rowNames = T)
 gdp_pc_ppp_2024 <- setNames(temp$gdp_pc_ppp_2024, rownames(temp))

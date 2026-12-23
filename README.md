@@ -18,7 +18,7 @@ Data and code for the version of the paper submitted to the *Journal of Public E
 
 ## Running the code
 
-The code was developed with R 4.4 and also tested with R 4.3.3. The working directory must be `code_robustness/`, so that `.Rprofile` is loaded: it installs and loads the packages and defines the helper functions. The conjoint analysis requires the patched version of `cjoint` (`devtools::install_github("bixiou/cjoint")`). Figures made with plotly are exported using orca.
+The code was developed with R 4.4. With R 4.3.3, the data preparation and the tables have been reproduced from this package; figures that need orca have not been re-exported. The working directory must be `code_robustness/`, so that `.Rprofile` is loaded: it installs and loads the packages and defines the helper functions. The conjoint analysis requires the patched version of `cjoint` (`devtools::install_github("bixiou/cjoint")`). With R 4.2 or later, `stargazer` 5.2.3 must be [patched](https://gist.github.com/alexeyknorre/b0780836f4cec04d41a863a683f91b53). Figures made with plotly are exported using [orca](https://github.com/plotly/orca).
 
 1. `.Rprofile`: packages and helper functions
 2. `1_rename.R`: names of the variables

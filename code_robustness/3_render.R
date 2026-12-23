@@ -659,7 +659,7 @@ compute_conjoint <- function(df_names = countries[!countries %in% c("SA", "RU")]
   coefs <- list()
   for (df in df_names) {
     print(df)
-    data <- d(df)[if (subset != "") d(df)[[subset]] else T, c(variables_conjoint_all, 'conjoint_misleading', 'conjoint', 'country', 'weight', 'n')]
+    data <- d(df)[if (subset != "") as.logical(d(df)[[subset]]) else T, c(variables_conjoint_all, 'conjoint_misleading', 'conjoint', 'country', 'weight', 'n')]
     main_language <- languages_country[[sub("p", "", df)]][1]
     csv.path <- paste0("../conjoint_analysis/ca_", df, "_", subset, ".csv")
     write.csv(data, csv.path, row.names = FALSE)
