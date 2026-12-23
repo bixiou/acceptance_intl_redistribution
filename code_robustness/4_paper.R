@@ -280,6 +280,8 @@ reg_anchoring_degree$coefficients[2]/5
 
 sapply(c("all", countries), function(c) round(wtd.mean(d(c)$custom_redistr_satisfied, d(c)$weight)))
 sapply(c("all", countries), function(c) round(wtd.mean(d(c)$custom_redistr_skip, d(c)$weight)))
+sapply(c("all", setdiff(countries, "RU")), function(c) round(wtd.mean(d(c)$custom_redistr_untouched, d(c)$weight, na.rm = T)))
+wtd.mean(all$custom_redistr_satisfied, all$weight * (all$custom_redistr_untouched %in% 100))
 decrit("custom_redistr_satisfied", all, which = all$vote_factor == "Left")
 decrit("custom_redistr_satisfied", all, which = all$vote_factor == "Far right")
 decrit("custom_redistr_satisfied", all, which = all$vote_factor == "Center-right or Right")
